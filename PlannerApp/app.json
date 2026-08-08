@@ -15,7 +15,26 @@
     "ios": {
       "supportsTablet": true
     },
+    "plugins": [
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "TodayTasks",
+              "label": "Today's Tasks",
+              "description": "Today's learning plan tasks with progress",
+              "minWidth": "250dp",
+              "minHeight": "180dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ],
     "android": {
+      "package": "com.mahipal.augustplanner",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
